@@ -1,0 +1,11 @@
+{"timestamp": "2025-10-05T08:50:00.514539Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2025-10-05T08:52:59.070154Z", "level": "info", "event": "Comparing files: census-in-us-history.pdf vs exploring-the-us-census.pdf"}
+{"session_path": "data\\document_compare\\session_20251005_142259_54001f43", "timestamp": "2025-10-05T08:52:59.086362Z", "level": "info", "event": "DocumentComparator initialized"}
+{"reference": "data\\document_compare\\session_20251005_142259_54001f43\\census-in-us-history.pdf", "actual": "data\\document_compare\\session_20251005_142259_54001f43\\exploring-the-us-census.pdf", "session": "session_20251005_142259_54001f43", "timestamp": "2025-10-05T08:52:59.091245Z", "level": "info", "event": "Files saved"}
+{"file": "data\\document_compare\\session_20251005_142259_54001f43\\census-in-us-history.pdf", "pages": 5, "timestamp": "2025-10-05T08:52:59.491306Z", "level": "info", "event": "PDF read successfully"}
+{"file": "data\\document_compare\\session_20251005_142259_54001f43\\exploring-the-us-census.pdf", "pages": 58, "timestamp": "2025-10-05T08:52:59.660068Z", "level": "info", "event": "PDF read successfully"}
+{"count": 2, "session": "session_20251005_142259_54001f43", "timestamp": "2025-10-05T08:52:59.660068Z", "level": "info", "event": "Documents combined"}
+{"timestamp": "2025-10-05T08:52:59.661778Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-05T08:52:59.661778Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"missing_keys": ["GOOGLE_API_KEY"], "timestamp": "2025-10-05T08:52:59.661778Z", "level": "error", "event": "Missing required API keys"}
+{"exc_info": true, "timestamp": "2025-10-05T08:52:59.661778Z", "level": "error", "event": "Comparison failed"}
