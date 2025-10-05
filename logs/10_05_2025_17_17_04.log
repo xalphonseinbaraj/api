@@ -1,0 +1,85 @@
+{"timestamp": "2025-10-05T09:17:13.982029Z", "level": "info", "event": "Serving UI homepage."}
+{"timestamp": "2025-10-05T09:17:26.831712Z", "level": "info", "event": "Received file for analysis: census-in-us-history.pdf"}
+{"session_id": "session_20251005_144726_96740675", "session_path": "E:\\KrishnaikProjects\\document_portal-updated\\api\\data\\document_analysis\\session_20251005_144726_96740675", "timestamp": "2025-10-05T09:17:26.834569Z", "level": "info", "event": "DocHandler initialized"}
+{"file": "census-in-us-history.pdf", "save_path": "E:\\KrishnaikProjects\\document_portal-updated\\api\\data\\document_analysis\\session_20251005_144726_96740675\\census-in-us-history.pdf", "session_id": "session_20251005_144726_96740675", "timestamp": "2025-10-05T09:17:26.838393Z", "level": "info", "event": "PDF saved successfully"}
+{"pdf_path": "E:\\KrishnaikProjects\\document_portal-updated\\api\\data\\document_analysis\\session_20251005_144726_96740675\\census-in-us-history.pdf", "session_id": "session_20251005_144726_96740675", "pages": 5, "timestamp": "2025-10-05T09:17:26.974354Z", "level": "info", "event": "PDF read successfully"}
+{"timestamp": "2025-10-05T09:17:26.982509Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-05T09:17:26.982509Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2025-10-05T09:17:26.982509Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_fn...", "GOOGLE_API_KEY": "AIzaSy..."}, "timestamp": "2025-10-05T09:17:26.982509Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2025-10-05T09:17:26.990697Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "google", "model": "gemini-2.0-flash", "timestamp": "2025-10-05T09:17:26.990697Z", "level": "info", "event": "Loading LLM"}
+{"timestamp": "2025-10-05T09:17:27.079669Z", "level": "info", "event": "DocumentAnalyzer initialized successfully"}
+{"timestamp": "2025-10-05T09:17:27.085469Z", "level": "info", "event": "Meta-data analysis chain initialized"}
+{"keys": ["Summary", "Title", "Author", "DateCreated", "LastModifiedDate", "Publisher", "Language", "PageCount", "SentimentTone"], "timestamp": "2025-10-05T09:17:31.446715Z", "level": "info", "event": "Metadata extraction successful"}
+{"timestamp": "2025-10-05T09:17:31.446715Z", "level": "info", "event": "Document analysis complete."}
+{"timestamp": "2025-10-05T09:17:54.467198Z", "level": "info", "event": "Comparing files: census-in-us-history.pdf vs exploring-the-us-census.pdf"}
+{"session_path": "data\\document_compare\\session_20251005_144754_2ceaf298", "timestamp": "2025-10-05T09:17:54.467198Z", "level": "info", "event": "DocumentComparator initialized"}
+{"reference": "data\\document_compare\\session_20251005_144754_2ceaf298\\census-in-us-history.pdf", "actual": "data\\document_compare\\session_20251005_144754_2ceaf298\\exploring-the-us-census.pdf", "session": "session_20251005_144754_2ceaf298", "timestamp": "2025-10-05T09:17:54.474069Z", "level": "info", "event": "Files saved"}
+{"file": "data\\document_compare\\session_20251005_144754_2ceaf298\\census-in-us-history.pdf", "pages": 5, "timestamp": "2025-10-05T09:17:54.529466Z", "level": "info", "event": "PDF read successfully"}
+{"file": "data\\document_compare\\session_20251005_144754_2ceaf298\\exploring-the-us-census.pdf", "pages": 58, "timestamp": "2025-10-05T09:17:54.710553Z", "level": "info", "event": "PDF read successfully"}
+{"count": 2, "session": "session_20251005_144754_2ceaf298", "timestamp": "2025-10-05T09:17:54.715830Z", "level": "info", "event": "Documents combined"}
+{"timestamp": "2025-10-05T09:17:54.717541Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-05T09:17:54.717541Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2025-10-05T09:17:54.717541Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_fn...", "GOOGLE_API_KEY": "AIzaSy..."}, "timestamp": "2025-10-05T09:17:54.717541Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2025-10-05T09:17:54.717541Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "google", "model": "gemini-2.0-flash", "timestamp": "2025-10-05T09:17:54.717541Z", "level": "info", "event": "Loading LLM"}
+{"model": "ChatGoogleGenerativeAI(model='models/gemini-2.0-flash', google_api_key=SecretStr('**********'), temperature=0.0, max_output_tokens=2048, client=<google.ai.generativelanguage_v1beta.services.generative_service.client.GenerativeServiceClient object at 0x00000284DC6CDDD0>, default_metadata=(), model_kwargs={})", "timestamp": "2025-10-05T09:17:54.726056Z", "level": "info", "event": "DocumentComparatorLLM initialized"}
+{"timestamp": "2025-10-05T09:17:54.726056Z", "level": "info", "event": "Invoking document comparison LLM chain"}
+{"response_preview": "[{'Page': '1', 'Changes': \"The entire content of page 1 is different between the two documents. The first document discusses the constitutional requirement for a census, its purpose, and how it has ev", "timestamp": "2025-10-05T09:18:04.820420Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-05T09:18:04.820420Z", "level": "info", "event": "Document comparison completed."}
+{"timestamp": "2025-10-05T09:20:27.060870Z", "level": "info", "event": "Indexing chat session. Session ID: None, Files: ['census-in-us-history.pdf']"}
+{"timestamp": "2025-10-05T09:20:27.060870Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-05T09:20:27.060870Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2025-10-05T09:20:27.060870Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_fn...", "GOOGLE_API_KEY": "AIzaSy..."}, "timestamp": "2025-10-05T09:20:27.067949Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2025-10-05T09:20:27.067949Z", "level": "info", "event": "YAML config loaded"}
+{"session_id": "session_20251005_145027_f64b3241", "temp_dir": "data\\session_20251005_145027_f64b3241", "faiss_dir": "faiss_index\\session_20251005_145027_f64b3241", "sessionized": true, "timestamp": "2025-10-05T09:20:27.067949Z", "level": "info", "event": "ChatIngestor initialized"}
+{"uploaded": "census-in-us-history.pdf", "saved_as": "data\\session_20251005_145027_f64b3241\\2a9dcbce.pdf", "timestamp": "2025-10-05T09:20:27.075279Z", "level": "info", "event": "File saved for ingestion"}
+{"count": 5, "timestamp": "2025-10-05T09:20:28.046742Z", "level": "info", "event": "Documents loaded"}
+{"chunks": 35, "chunk_size": 1000, "overlap": 200, "timestamp": "2025-10-05T09:20:28.053302Z", "level": "info", "event": "Documents split"}
+{"model": "models/text-embedding-004", "timestamp": "2025-10-05T09:20:28.053302Z", "level": "info", "event": "Loading embedding model"}
+Loading faiss with AVX2 support.
+Successfully loaded faiss with AVX2 support.
+Failed to load GPU Faiss: name 'GpuIndexIVFFlat' is not defined. Will not load constructor refs for GPU indexes. This is only an error if you're trying to use GPU Faiss.
+{"added": 1, "index": "faiss_index\\session_20251005_145027_f64b3241", "timestamp": "2025-10-05T09:20:30.058706Z", "level": "info", "event": "FAISS index updated"}
+{"timestamp": "2025-10-05T09:20:30.062358Z", "level": "info", "event": "Index created successfully for session: session_20251005_145027_f64b3241"}
+{"timestamp": "2025-10-05T09:20:34.853123Z", "level": "info", "event": "Received chat query: 'How census works in 1870 in US' | session: session_20251005_145027_f64b3241"}
+{"timestamp": "2025-10-05T09:20:34.853123Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-05T09:20:34.853123Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2025-10-05T09:20:34.853123Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_fn...", "GOOGLE_API_KEY": "AIzaSy..."}, "timestamp": "2025-10-05T09:20:34.858872Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2025-10-05T09:20:34.860792Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "google", "model": "gemini-2.0-flash", "timestamp": "2025-10-05T09:20:34.860792Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251005_145027_f64b3241", "timestamp": "2025-10-05T09:20:34.865253Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251005_145027_f64b3241", "timestamp": "2025-10-05T09:20:34.865253Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-05T09:20:34.867101Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-05T09:20:34.867101Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2025-10-05T09:20:34.867101Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_fn...", "GOOGLE_API_KEY": "AIzaSy..."}, "timestamp": "2025-10-05T09:20:34.867101Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2025-10-05T09:20:34.870991Z", "level": "info", "event": "YAML config loaded"}
+{"model": "models/text-embedding-004", "timestamp": "2025-10-05T09:20:34.871752Z", "level": "info", "event": "Loading embedding model"}
+{"session_id": "session_20251005_145027_f64b3241", "timestamp": "2025-10-05T09:20:34.922055Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index\\session_20251005_145027_f64b3241", "index_name": "index", "k": 5, "session_id": "session_20251005_145027_f64b3241", "timestamp": "2025-10-05T09:20:34.922055Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251005_145027_f64b3241", "user_input": "How census works in 1870 in US", "answer_preview": "I am sorry, but the text does not provide information on how the census worked in 1870 in the US. The provided text only describes how the census work", "timestamp": "2025-10-05T09:20:36.913287Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-05T09:20:36.913287Z", "level": "info", "event": "Chat query handled successfully."}
+{"timestamp": "2025-10-05T09:20:49.212817Z", "level": "info", "event": "Received chat query: 'How census works in 1830 in US' | session: session_20251005_145027_f64b3241"}
+{"timestamp": "2025-10-05T09:20:49.212817Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-05T09:20:49.212817Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2025-10-05T09:20:49.212817Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_fn...", "GOOGLE_API_KEY": "AIzaSy..."}, "timestamp": "2025-10-05T09:20:49.212817Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2025-10-05T09:20:49.219703Z", "level": "info", "event": "YAML config loaded"}
+{"provider": "google", "model": "gemini-2.0-flash", "timestamp": "2025-10-05T09:20:49.219703Z", "level": "info", "event": "Loading LLM"}
+{"session_id": "session_20251005_145027_f64b3241", "timestamp": "2025-10-05T09:20:49.225223Z", "level": "info", "event": "LLM loaded successfully"}
+{"session_id": "session_20251005_145027_f64b3241", "timestamp": "2025-10-05T09:20:49.226400Z", "level": "info", "event": "ConversationalRAG initialized"}
+{"timestamp": "2025-10-05T09:20:49.227962Z", "level": "info", "event": "Running in LOCAL mode: .env loaded"}
+{"timestamp": "2025-10-05T09:20:49.227962Z", "level": "info", "event": "Loaded GROQ_API_KEY from individual env var"}
+{"timestamp": "2025-10-05T09:20:49.227962Z", "level": "info", "event": "Loaded GOOGLE_API_KEY from individual env var"}
+{"keys": {"GROQ_API_KEY": "gsk_fn...", "GOOGLE_API_KEY": "AIzaSy..."}, "timestamp": "2025-10-05T09:20:49.227962Z", "level": "info", "event": "API keys loaded"}
+{"config_keys": ["faiss_db", "embedding_model", "retriever", "llm"], "timestamp": "2025-10-05T09:20:49.232140Z", "level": "info", "event": "YAML config loaded"}
+{"model": "models/text-embedding-004", "timestamp": "2025-10-05T09:20:49.232140Z", "level": "info", "event": "Loading embedding model"}
+{"session_id": "session_20251005_145027_f64b3241", "timestamp": "2025-10-05T09:20:49.240880Z", "level": "info", "event": "LCEL graph built successfully"}
+{"index_path": "faiss_index\\session_20251005_145027_f64b3241", "index_name": "index", "k": 5, "session_id": "session_20251005_145027_f64b3241", "timestamp": "2025-10-05T09:20:49.240880Z", "level": "info", "event": "FAISS retriever loaded successfully"}
+{"session_id": "session_20251005_145027_f64b3241", "user_input": "How census works in 1830 in US", "answer_preview": "The first censuses were conducted by U.S. marshals and assistants appointed to personally contact individuals living within a certain area. These cens", "timestamp": "2025-10-05T09:20:51.475862Z", "level": "info", "event": "Chain invoked successfully"}
+{"timestamp": "2025-10-05T09:20:51.475862Z", "level": "info", "event": "Chat query handled successfully."}
